@@ -1,0 +1,13 @@
+.container {
+  padding: 6rem; /* 96px desktop */
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1439px) {
+  .container {
+    padding: 1rem;
+  }
+}
+    
+    
